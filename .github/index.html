@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LILEM - Главная</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+  <style>
+    body { padding-top: 70px; font-family: 'Arial', sans-serif; }
+    .hero { 
+      background: url('https://via.placeholder.com/1200x400/FF6F61/FFFFFF?text=LILEM+Швейная+фабрика') center/cover no-repeat; 
+      height: 400px; 
+      display: flex; 
+      align-items: center; 
+      justify-content: center; 
+      color: rgb(215, 22, 115); 
+      text-shadow: 2px 2px 4px black;
+    }
+    footer { background-color: #f8f9fa; padding: 20px 0; }
+    .btn-primary { background-color: #FF6F61; border-color: #FF6F61; }
+    .btn-primary:hover { background-color: #e65b50; border-color: #e65b50; }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src = " " alt="Production" class="card-img-top"> LILEM
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Главная</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Продукция</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Контакты</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero text-center">
+  <div>
+    <h1>Добро пожаловать в LILEM!</h1>
+    <p>Яркая, качественная и современная швейная фабрика</p>
+    <a href="products.html" class="btn btn-primary btn-lg mt-3">Посмотреть продукцию</a>
+  </div>
+</section>
+
+<!-- About Section -->
+<section class="container my-5 text-center">
+  <h2>О нашей фабрике</h2>
+  <p class="lead">LILEM — это швейная фабрика с современными линиями производства. Мы создаём ткани, одежду и аксессуары высочайшего качества для вашего бизнеса и индивидуальных заказов.</p>
+</section>
+
+<!-- Footer -->
+<footer class="text-center mt-5">
+  <p>© 2025 LILEM | <i class="bi bi-envelope"></i> info@LILEM.com | <i class="bi bi-telephone"></i> +1 123-456-7890</p>
+</footer>
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

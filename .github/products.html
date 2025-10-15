@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LILEM - Продукция</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+  <style>
+    body { padding-top: 70px; font-family: 'Arial', sans-serif; }
+    .card-icon { font-size: 2rem; color: #FF6F61; margin-right: 8px; }
+    footer { background-color: #f8f9fa; padding: 20px 0; }
+    .btn-primary { background-color: #FF6F61; border-color: #FF6F61; }
+    .btn-primary:hover { background-color: #e65b50; border-color: #e65b50; }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src=" " alt="LILEM Logo" class="d-inline-block align-text-top"> LILEM
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+        <li class="nav-item"><a class="nav-link active" href="products.html">Продукция</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Контакты</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Products Section -->
+<section class="container my-5">
+  <h2 class="mb-4 text-center">Наша продукция</h2>
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+    <!-- Product 1 -->
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="https://d78q1a1hdx4rw.cloudfront.net/Blog/2019/new-fabrics-july/BG-new-fabrics-july-14.jpg" class="card-img-top" alt="Ткани">
+        <div class="card-body">
+          <h5 class="card-title"><i class="bi bi-palette card-icon"></i>Ткани</h5>
+          <p class="card-text">Разноцветные ткани высокого качества.</p>
+          <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#productModal1">Подробнее</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="https://avatars.mds.yandex.net/i?id=98d9588ba067328eea2a20bd47e249f9_l-5434079-images-thumbs&n=13" class="card-img-top" alt="Одежда">
+        <div class="card-body">
+          <h5 class="card-title"><i class="bi bi-shirt card-icon"></i>Готовая одежда</h5>
+          <p class="card-text">Модные коллекции для мужчин и женщин.</p>
+          <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#productModal2">Подробнее</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="https://avatars.mds.yandex.net/i?id=481ddca99468028658969fe459d4333a85055957-16427243-images-thumbs&n=13" class="card-img-top" alt="Производственные линии">
+        <div class="card-body">
+          <h5 class="card-title"><i class="bi bi-gear card-icon"></i>Производственные линии</h5>
+          <p class="card-text">Современные линии с автоматическими машинами.</p>
+          <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#productModal3">Подробнее</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Modals -->
+<!-- Product 1 Modal -->
+<div class="modal fade" id="productModal1" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Ткани</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>Широкий ассортимент тканей: хлопок, лен, шелк, синтетика.</p>
+        <img src="https://avatars.mds.yandex.net/i?id=a9d23223a89a5190d2476737242223c7_l-4080717-images-thumbs&n=13" class="img-fluid" alt="Ткани Detail">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Product 2 Modal -->
+<div class="modal fade" id="productModal2" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Готовая одежда</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>Современные коллекции одежды для женщин и мужчин. Стиль, качество и комфорт.</p>
+        <img src="https://i.pinimg.com/736x/1b/9b/e5/1b9be59f9b4beb864186463a5dc924fa.jpg" class="img-fluid" alt="Одежда Detail">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Product 3 Modal -->
+<div class="modal fade" id="productModal3" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Производственные линии</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>Современные линии с автоматическими машинами обеспечивают высокую скорость производства.</p>
+        <img src="https://avatars.mds.yandex.net/i?id=7d66e84b49c84f15541bf16d50dd8c02_l-10595999-images-thumbs&n=13" class="img-fluid" alt="Производство Detail">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="text-center mt-5">
+  <p>© 2025 LILEM | <i class="bi bi-envelope"></i> info@lilem.com | <i class="bi bi-telephone"></i> +1 123-456-7890</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
